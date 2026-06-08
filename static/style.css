@@ -1,0 +1,15 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.cabecalho{
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    background-color: antiquewhite;
+    background-image:url("img/Gemini_Generated_Image_nb72v6nb72v6nb72.png");
+    background-size: cover;
+    background-position: center;
+    padding:  500px;
+
+}
